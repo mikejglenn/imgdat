@@ -1,0 +1,21 @@
+Microsoft Visual Studio Solution File, Format Version 8.00
+Project("{F184B08F-C81C-45F6-A57F-5ABD9991F28F}") = "imgDat1", "imgDat1.vbproj", "{2F16AF29-FF0B-4D2B-A45E-40664DDDA4FD}"
+	ProjectSection(ProjectDependencies) = postProject
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfiguration) = preSolution
+		Debug = Debug
+		Release = Release
+	EndGlobalSection
+	GlobalSection(ProjectConfiguration) = postSolution
+		{2F16AF29-FF0B-4D2B-A45E-40664DDDA4FD}.Debug.ActiveCfg = Debug|.NET
+		{2F16AF29-FF0B-4D2B-A45E-40664DDDA4FD}.Debug.Build.0 = Debug|.NET
+		{2F16AF29-FF0B-4D2B-A45E-40664DDDA4FD}.Release.ActiveCfg = Release|.NET
+		{2F16AF29-FF0B-4D2B-A45E-40664DDDA4FD}.Release.Build.0 = Release|.NET
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+	EndGlobalSection
+	GlobalSection(ExtensibilityAddIns) = postSolution
+	EndGlobalSection
+EndGlobal
